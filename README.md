@@ -1,6 +1,6 @@
 # 🐳 Image API Project (Flask + Nginx + Docker Compose)
 
-This project demonstrates how to build a simple **Flask API** and serve it through **Nginx** using **Docker Compose**.  
+This project build a simple **Flask API** and serve it through **Nginx** using **Docker Compose**.  
 It includes two containers:
  (`img-api`)
  (`img-nginx`)
